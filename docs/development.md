@@ -22,13 +22,7 @@ bin\Release\net9.0-windows\ScrollFlip.exe
 
 ## 发布
 
-推荐发布自包含单文件版本，用户不需要另外安装 .NET：
-
-```powershell
-dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o publish
-```
-
-如果希望发布依赖系统运行时的较小版本：
+当前发布依赖 .NET 9 Desktop Runtime 的单文件版本：
 
 ```powershell
 dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o publish

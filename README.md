@@ -34,26 +34,27 @@ ScrollFlip 是一个 Windows 托盘小工具。它会识别你正在使用的鼠
 
 ## 下载与安装
 
-本仓库的 **Releases** 提供两种 Windows x64 包：
+本仓库的 **Releases** 提供 Windows x64 单文件包：
 
-| 发布包 | 是否包含 .NET 运行时 | 适合谁 |
-| --- | --- | --- |
-| `ScrollFlip-v1.0.4-win-x64-self-contained.zip` | 包含 .NET 9 运行时 | **推荐**，无需另外安装 .NET；文件较大 |
-| `ScrollFlip-v1.0.4-win-x64-requires-dotnet9.zip` | 不包含 | 已经安装 .NET 9 Desktop Runtime 的用户；文件较小 |
+```text
+ScrollFlip-v1.0.4-win-x64-requires-dotnet9.zip
+```
 
-1. 从 Releases 下载适合的 zip。
-2. 解压到任意目录，双击 `ScrollFlip.exe`。这是单文件发布包，不需要额外 DLL。
-3. Windows 会请求管理员权限，允许后程序会出现在系统托盘。
-4. 只有 `requires-dotnet9` 版本需要先安装 [.NET 9 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/9.0)。
+发布包不包含 .NET 运行时，使用前需要安装 [.NET 9 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/9.0)。
+
+1. 安装 .NET 9 Desktop Runtime。
+2. 从 Releases 下载 zip，解压到任意目录。
+3. 双击 `ScrollFlip.exe`。这是单文件发布包，不需要额外 DLL。
+4. Windows 会请求管理员权限，允许后程序会出现在系统托盘。
 
 > 如果没有可用的预编译版本，可以按照 [开发与构建](docs/development.md) 自行构建。
 
 **系统要求**
 
 - Windows 10 2004+ 或 Windows 11
+- [.NET 9 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/9.0)
 - HID 鼠标或精密触控板（PS/2 等非 HID 设备不支持）
 - 管理员权限（写入设备注册表和重新加载设备需要）
-- 精简版需要 .NET 9 Desktop Runtime；自包含版无需额外运行时
 
 > 当前构建没有购买商业代码签名证书，首次运行时 Windows SmartScreen 可能提示未知发布者。建议只从本仓库的 Releases 下载，或者自行从源码构建。不要运行来源不明的可执行文件。
 
